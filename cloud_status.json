@@ -1,0 +1,11 @@
+
+{
+  "device_id": "FAILA-AR-01",
+  "mahasiswa_nama": "Faila Syifa",
+  "mahasiswa_nim": "42240181",
+  "status_alarm": "AMAN",
+  "pesan": "Data tersinkron dari GitHub Cloud",
+  "suhu": 26.5,
+  "kelembapan": 58,
+  "model_scale": 0.25
+}
